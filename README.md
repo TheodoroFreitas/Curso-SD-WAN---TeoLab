@@ -80,6 +80,4 @@ Contribuições, sugestões e correções são sempre bem-vindas!
 
 *O conhecimento se consolida quando conseguimos ensiná-lo.*
 
-**Estudar • Praticar • Ensinar • Evoluir**
-
 </div>
