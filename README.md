@@ -15,7 +15,7 @@
 
 ## 📖 Sobre o projeto
 
-O **TeoLab** é um projeto de aprendizado e documentação técnica voltado à infraestrutura de redes, com foco em tecnologias SD-WAN.
+O **TeoLab** é um projeto de aprendizado e documentação técnica voltado à infraestrutura de redes.
 
 Este repositório tem como objetivo consolidar meus conhecimentos por meio da criação de aulas didáticas, documentação técnica e laboratórios práticos.
 
